@@ -6,7 +6,7 @@
   },
   "exported_at": "2026-11-18T18:55:39.011Z",
   "name": "Arma 3 - Antistasi Ultimate (Linux)",
-  "author": "inocent16@example.com",
+  "author": "gaming@inno16.de",
   "description": "Linux Arma 3 dedicated server for Antistasi Ultimate. Retains the upstream Pterodactyl Arma 3 installation and Workshop HTML preset workflow. Mission switching is intended to use the in-game #missions admin command; validate on a test server before production use.",
   "features": [
     "steam_disk_space"
